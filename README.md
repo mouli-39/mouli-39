@@ -101,3 +101,160 @@ Here are some ideas to get you started:
 ---
 
 ⭐ *"Building innovative solutions, one project at a time!"*
+
+
+
+
+<div align="center">
+
+# 👋 Hi, I'm Mouli Pedapati
+
+### AI & Full Stack Developer | Machine Learning Enthusiast
+
+Building intelligent applications and solving real-world problems with technology.
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Smart+Applications;Passionate+Problem+Solver" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 💻 Passionate about Full Stack Development and Artificial Intelligence.
+- 🤖 Interested in AI, Machine Learning and Automation.
+- 🚀 Building real-world applications using modern technologies.
+- 🌱 Continuously learning and exploring new technologies.
+- 🤝 Interested in collaboration and innovative projects.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,c" />
+</p>
+
+### Frontend Development
+<p>
+<img src="https://skillicons.dev/icons?i=react,html,css" />
+</p>
+
+### Backend Development
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi" />
+</p>
+
+### Database & Tools
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,vscode" />
+</p>
+
+### AI & Automation
+
+<p>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/OCR-007ACC?style=for-the-badge" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. ThinkMeet – AI Meeting Assistant
+
+**Tech Stack:** React.js | Node.js | FastAPI | PostgreSQL | OpenAI Whisper | Socket.IO | n8n
+
+- Developed an AI-powered meeting assistant that automatically joins scheduled meetings and records sessions.
+- Integrated OpenAI Whisper for live speech-to-text transcription.
+- Generated AI-powered meeting summaries and action items.
+- Implemented JWT authentication and real-time notifications.
+- Automated meeting documentation and action-item delivery through email.
+
+🔗 **[View ThinkMeet Repository](https://github.com/mouli-39/Think-meet)**
+
+---
+
+### 2. Smart Parking System
+
+**Tech Stack:** Full Stack | OCR | REST API | JWT
+
+- Developed a full-stack smart parking system for automated parking allocation and vehicle monitoring.
+- Implemented role-based access management.
+- Added driver preferences and dynamic parking fee configuration.
+- Integrated OCR threshold controls and offline verification.
+- Implemented parking capacity alerts and management settings.
+
+🔗 **[View Smart Parking Repository](https://github.com/mouli-39/Smart-Parking-System)**
+
+---
+
+### 3. AI Attendance System
+
+**Tech Stack:** TypeScript | Artificial Intelligence
+
+- Developed an AI-assisted attendance management project.
+- Focused on intelligent attendance tracking.
+
+🔗 **[View Repository](https://github.com/mouli-39/Ai-Attendence-System)**
+
+---
+
+### 4. Intelligence Pipeline
+
+**Tech Stack:** Python | AI
+
+- Developed an AI intelligence pipeline project.
+- Explored AI-based processing and automation.
+
+🔗 **[View Repository](https://github.com/mouli-39/intelligence-pipeline)**
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mouli-39&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mouli-39&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=mouli-39&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/mouli-39">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/mouli-pedapati-ab62a9369/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:pedapatimouli764@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### 💡 "Turning Ideas into Intelligent Solutions!"
+
+⭐ Thanks for visiting my GitHub profile!
+
+</div>
+
